@@ -1,4 +1,4 @@
-\# 🎬 Movie Recommendation System
+\#  Movie Recommendation System
 
 
 
@@ -6,7 +6,7 @@ A content-based Movie Recommendation System built using Python and Streamlit. It
 
 
 
-\## 🚀 Features
+\##  Features
 
 
 
@@ -22,7 +22,7 @@ A content-based Movie Recommendation System built using Python and Streamlit. It
 
 
 
-\## 🛠️ Technologies Used
+\##  Technologies Used
 
 
 
@@ -42,7 +42,7 @@ A content-based Movie Recommendation System built using Python and Streamlit. It
 
 
 
-\## 📂 Project Structure
+\##  Project Structure
 
 
 
@@ -70,7 +70,7 @@ movies-recommender-system/
 
 
 
-\## ⚙️ Installation and Setup
+\##  Installation and Setup
 
 
 
@@ -116,7 +116,7 @@ streamlit run app.py
 
 
 
-\## 🔑 API Configuration
+\##  API Configuration
 
 
 
@@ -128,11 +128,11 @@ Configure your TMDB API key securely using environment variables or Streamlit se
 
 
 
-\## 👩‍💻 Author
+\##  Author
 
 
 
-Sujitha
+Sujitha M
 
 
 
