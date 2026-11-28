@@ -124,7 +124,7 @@ This project uses the TMDB API to retrieve movie information and posters.
 
 
 
-Configure your TMDB API key securely using environment variables or Streamlit secrets. Never upload your API key to GitHub.
+
 
 
 
